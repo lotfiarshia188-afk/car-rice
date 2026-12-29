@@ -1,0 +1,6 @@
+{
+  "name": "Riva Corsa",
+  "description": "Mobile-first 3D hypercar racing and showroom machine with clearcoat PBR rendering, planar wet-road reflections, volumetric lighting, GPU particles, HDR bloom, motion blur, and procedural flat-plane V10 sound design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
